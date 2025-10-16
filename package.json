@@ -1,0 +1,24 @@
+{
+  "name": "playing_thing",
+  "version": "1.0.0",
+  "description": "Discord presence tracker and display server",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "discord",
+    "presence",
+    "express",
+    "status"
+  ],
+  "author": "marcheesed",
+  "license": "ISC",
+  "dependencies": {
+    "discord.js": "^14.23.2",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0"
+  }
+}
